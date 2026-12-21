@@ -1,6 +1,6 @@
 {
   "name": "mynamespace_myapp_app",
-  "version": "0.0.1",
+  "version": "0.0.20261221162855",
   "exports": {
     "node": {
       "import": "./node.mjs",
@@ -14,6 +14,10 @@
   "module": "./web.mjs",
   "browser": "./web.js",
   "types": "./web.d.ts",
+  "dependencies": {
+    "autoinstall": "*",
+    "jsdom": "*"
+  },
   "keywords": [
     "$mynamespace_myapp_app",
     "$mynamespace_myapp",
@@ -376,9 +380,5 @@
     "$mol_bus",
     "$mynamespace_myapp_profile",
     "$giper_baza_entity"
-  ],
-  "dependencies": {
-    "autoinstall": "*",
-    "jsdom": "*"
-  }
+  ]
 }
